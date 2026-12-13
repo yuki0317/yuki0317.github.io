@@ -1,23 +1,25 @@
 # Basic Information
-title: Your Name
-position: Ph.D. Student
-affiliation: Your Affiliation
-affiliation_link: https://www.example.edu/
+title: Yuki Suzuki
+position: Researcher
+affiliation: No affiliation
+affiliation_link: https://yuki0317.github.io/
 email: yourname (at) example.edu
+
+lang: en-US
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
 keywords: minimal light
 description: The Minimal Light is a simple and elegant Jekyll theme for an academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+canonical: https://yuki0317.github.io/
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/
+google_scholar: https://scholar.google.co.jp/citations?hl=ja&user=ICMmfugAAAAJ
 cv_link: assets/files/curriculum_vitae.pdf
-github_link: https://github.com/
-linkedin: https://www.linkedin.com/
-twitter: https://twitter.com/
+github_link: https://github.com/yuki0317
+linkedin: https://www.linkedin.com/in/yuki-s-724382267
+twitter: https://x.com/YukiSuz96817687
 
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
@@ -35,7 +37,7 @@ auto_dark_mode: true
 
 # Font
 # You may use this option to choose between Serif and Sans Serif fonts.
-font: "Serif" # or "Sans Serif"
+font: "Sans Serif" # or "Sans Serif"
 
 # Google Analytics ID
 # Uncomment the line below and fill in your Google Analytics 4 measurement ID (G-XXXXXXXXXX) to enable it.

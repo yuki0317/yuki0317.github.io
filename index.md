@@ -2,22 +2,32 @@
 layout: homepage
 ---
 
+[About Me](#about-me) |
+[Research](#research) |
+[Biography](#biography) |
+[Software](#software) |
+[Publications](#publications)
+
 ## About Me
 
-I am a Ph.D. student at ...
+I am a researcher in
 
-## Research Interests
+## Research
 
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
+## Biography
 
-## News
+### Education
 
-- **[Feb. 2020]** Our paper about incremental learning is accepted to CVPR 2020.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
-- **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
+<!-- Add your academic background here. -->
+
+### Professional Experience
+
+<!-- Add your professional experience here. -->
+
+## Software
+
+<!-- Add your publicly available research software here. -->
+
 
 {% include_relative _includes/publications.md %}
 
-{% include_relative _includes/service.md %}
