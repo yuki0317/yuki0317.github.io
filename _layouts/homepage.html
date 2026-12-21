@@ -40,7 +40,7 @@
   <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
   {% endif %}
 
-  <!-- MathJax configuration -->
+  {% if site.enable_mathjax %}
   <script>
     window.MathJax = {
       tex: {
@@ -54,6 +54,7 @@
   <!-- MathJax library -->
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
   </script>
+  {% endif %}
 
 </head>
 
