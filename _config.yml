@@ -41,7 +41,7 @@ font: "Sans Serif" # or "Sans Serif"
 
 # Google Analytics ID
 # Uncomment the line below and fill in your Google Analytics 4 measurement ID (G-XXXXXXXXXX) to enable it.
-# google_analytics: G-XXXXXXXXXX
+google_analytics: G-ZEK600VTNT
 
 # Use this project as a remote theme for GitHub Pages
 # See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
