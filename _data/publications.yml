@@ -1,21 +1,31 @@
 main:
 
-  - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
-    authors: Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
-    conference_short: MICCAI
-    conference: International Conference on Medical Image Computing and Computer-Assisted Intervention <strong>(MICCAI)</strong>, 2023.
-    pdf: https://arxiv.org/pdf/2306.00988.pdf
-    code: https://github.com/MrGiovanni/ContinualLearning
-    bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: ./assets/img/teaser_example_2.webp
-    notes: Early Accept
+  - title: Imaging paleoslabs and inferring the Clapeyron slope in D^{\prime\prime} beneath the northern Pacific based on high-resolution inversion of seismic waveforms for 3-D transversely isotropic structure
+    authors: <strong><u>Yuki Suzuki</u></strong>, Kenji Kawai, Robert J Geller
+    conference_short: PEPI
+    conference: Physics of the Earth and Planetary Interiors <strong>(PEPI)</strong>, 2021.
 
-  - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
-    authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
-    conference_short: CVPR
-    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-    pdf: https://arxiv.org/pdf/2002.10211.pdf
-    code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-    page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    notes: Oral Presentation
-    image: ./assets/img/teaser_example.webp
+  - title: Seismic velocity structure of the upper inner core in the north polar region
+    authors: Toshiki Ohtaki, Satoru Tanaka, Satoshi Kaneshima, Weerachai Siripunvaraporn, Songkhun Boonchaisuk, Sutthipong Noisagool, Kenji Kawai, Taewoon Kim, <u>Yuki Suzuki</u>, Yasushi Ishihara, Koji Miyakawa, Nozomu Takeuchi
+    conference_short: PEPI
+    conference: Physics of the Earth and Planetary Interiors <strong>(PEPI)</strong>, 2021.
+
+  - title: High-resolution 3-D S-velocity structure in the D^{\prime\prime} region at the western margin of the Pacific LLSVP: Evidence for small-scale plumes and paleoslabs
+    authors: <strong><u>Yuki Suzuki</u></strong>, Kenji Kawai, Robert J Geller, Satoru Tanaka, Weerachai Siripunvaraporn, Songkhun Boonchaisuk, Sutthipong Noisagool, Yasushi Ishihara, Taewoon Kim
+    conference_short: PEPI
+    conference: Physics of the Earth and Planetary Interiors <strong>(PEPI)</strong>, 2020.
+
+  - title: Thai Seismic Array (TSAR) Project.
+    authors: Satoru Tanaka, Weerachai Siripunvaraporn, Songkhun Boonchaisuk, Sutthipong Noisagool, Taewoon Kim, Kenji Kawai, <u>Yuki Suzuki</u>, Yasushi Ishihara, Ryohei Iritani, Koji Miyakawa, Nozomu Takeuchi, Hitoshi Kawakatsu
+    conference_short: BERI
+    conference: Bulletin of the Earthquake Research Institute <strong>(BERI)</strong>, 2019.
+    pdf: https://repository.dl.itc.u-tokyo.ac.jp/record/53890/files/IHO941401.pdf
+    notes: Open Access
+
+  - title: Waveform inversion for 3-D S-velocity structure of D^{\prime\prime} beneath the Northern Pacific: possible evidence for a remnant slab and a passive plume
+    authors: <strong><u>Yuki Suzuki</u></strong>, Kenji Kawai, Robert J Geller, Anselme F.E. Borgeaud, Kensuke Konishi
+    conference_short: EPS
+    conference: Earth, Planets and Space <strong>(EPS)</strong>, 2016.
+    pdf: https://link.springer.com/content/pdf/10.1186/s40623-016-0576-0.pdf
+    notes: Open Access
+
