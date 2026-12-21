@@ -1,0 +1,67 @@
+# Selected presentations at international conferences or international sessions.
+# date: "YYYY-MM" if the month is known, otherwise "YYYY".
+# invited: true marks an invited talk. Entries are sorted by date in the template.
+# Optional fields: type, slides, poster, abstract, url.
+main:
+  - title: 'Imaging paleoslabs and inferring the Clapeyron slope and heat flow in D″ beneath the northern Pacific based on high-resolution inversion of seismic waveforms for 3-D transversely isotropic structure'
+    authors: '<strong>Suzuki, Y.</strong>, Kawai, K., Geller, R. J.'
+    conference: 'JpGU meeting'
+    location: 'Online'
+    date: '2021-06'
+    invited: true
+
+  - title: 'Inversion of body-wave waveforms to infer high-resolution 3-D S-velocity structure in the D″ region at the western margin of the Pacific LLSVP: Evidence for small-scale plumes and paleoslabs'
+    authors: '<strong>Suzuki, Y.</strong>, Kawai, K., Geller, R. J., Tanaka, S., Siripunvaraporn, W., Boonchaisuk, S., Noisagool, S., Ishihara, Y., Kim, T.'
+    conference: 'AGU Fall Meeting'
+    location: 'Online'
+    date: '2020-12'
+    invited: true
+
+  - title: 'Waveform inversion for 3D anisotropic structure in D″ beneath the Northern Pacific: Constraints on mineralogy and flow in the lowermost mantle'
+    authors: '<strong>Suzuki, Y.</strong>, Kawai, K., Geller, R.J.'
+    conference: 'JpGU meeting'
+    location: 'Makuhari'
+    date: '2019-05'
+    invited: false
+
+  - title: 'Full-Waveform Inversion for Localized 3-D Shear Velocity Structure in D″ Beneath the Western Pacific Using Thai Seismic Array (TSAR) Data'
+    authors: '<strong>Suzuki Y.</strong>, Kawai K., Geller R.J., Tanaka S., Siripunvaraporn W., Boonchaisuku, S., Sutthipong, N., Ishihara Y., Kin T., Miyakawa K., Takeuchi N.'
+    conference: 'AOGS 15th Annual Meeting'
+    location: 'Honolulu'
+    date: '2018-06'
+    invited: false
+
+  - title: 'Waveform tomography for 3-D shear velocity structure in the lowermost mantle beneath the Northern Pacific'
+    authors: '<strong>Suzuki, Y.</strong>, Kawai, K., Geller, R.J., Konishi, K.'
+    conference: 'JpGU meeting'
+    location: 'Makuhari'
+    date: '2018-05'
+    invited: false
+
+  - title: '3-D S-velocity structure in the lowermost mantle beneath the Northern Pacific'
+    authors: '<strong>Suzuki Y.</strong>, Kawai K., Geller R.J., Borgeaud A.F.E., Konishi K.'
+    conference: 'AGU Fall Meeting'
+    location: 'New Orleans'
+    date: '2017-12'
+    invited: false
+
+  - title: 'Recent results of waveform inversion for localized 3-D shear wave velocity structure of D″'
+    authors: 'Geller R.J., Borgeaud A.F.E., <strong>Suzuki Y.</strong>, Kawai K., Konishi K.'
+    conference: 'AOGS 13th Annual Meeting'
+    location: 'Beijing'
+    date: '2016-08'
+    invited: false
+
+  - title: 'Waveform Inversion for 3D Shear Wave Velocity Structure in the Lowermost Mantle'
+    authors: 'Kawai K., Konishi K., Borgeaud A.F.E., <strong>Suzuki Y.</strong>, Geller R.J.'
+    conference: 'Goldschmidt meeting'
+    location: 'Yokohama'
+    date: '2016-06'
+    invited: false
+
+  - title: 'Waveform inversion for 3-D shear wave velocity structure within D″ beneath the Northern Pacific and Alaska'
+    authors: '<strong>Suzuki, Y.</strong>, Kawai, K., Geller, R.J., Konishi, K.'
+    conference: 'JpGU meeting'
+    location: 'Makuhari'
+    date: '2016-05'
+    invited: false

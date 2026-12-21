@@ -31,3 +31,5 @@ I am a researcher in
 
 {% include_relative _includes/publications.md %}
 
+{% include_relative _includes/presentations.md %}
+
